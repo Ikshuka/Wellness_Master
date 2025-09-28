@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Wellness Master</string>
+    <string name="welcome_message">Hello there!</string>
+    <string name="username_hint">Enter your username</string>
+    <string name="my_screen_title">User Profile</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- <string name="app_name">My Cool App</string> -->
+
+    <!-- <string name="app_name">My Cool App</string> -->
+</resources>
